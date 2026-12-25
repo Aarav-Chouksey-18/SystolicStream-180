@@ -27,7 +27,7 @@ These results establish the reported tested behaviors and the configured formal 
 | Innovus geometry-rule violations | 0 |
 | Innovus process-antenna violations | 0 |
 
-The final routed core was exported to GDSII and its routed netlist passed the reported formal checks. The overview figure aggregates non-via placement positions from the actual project layout into broad, normalized regions. It is a qualitative illustration only, not a physical density-rule or congestion report.
+The final routed core was exported to GDSII and its routed netlist passed the reported formal checks. The main overview is a cropped actual Innovus screenshot; an alternative footprint was rendered from the final Innovus GDS export. Neither is a physical density-rule or congestion report, and neither provides editable geometry.
 
 ## Important limitations
 
