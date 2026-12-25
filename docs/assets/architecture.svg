@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="372" viewBox="0 0 1120 372" role="img" aria-labelledby="title desc">
+  <title id="title">SystolicLink-180 conceptual architecture</title>
+  <desc id="desc">Host communicates through a compact interface adapter with an existing systolic compute core. Conceptual view, not an implementation schematic.</desc>
+  <rect width="1120" height="372" rx="24" fill="#101c30"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="44" y="60" fill="#edf4ff" font-size="30" font-weight="700">Architecture at a glance</text>
+    <text x="44" y="91" fill="#9fb1c8" font-size="17">A smaller integration boundary around the preserved compute design.</text>
+    <g fill="#1c3049" stroke="#526784" stroke-width="2">
+      <rect x="44" y="145" width="270" height="142" rx="18"/>
+      <rect x="425" y="133" width="270" height="166" rx="18" stroke="#32c8b0" stroke-width="3"/>
+      <rect x="806" y="145" width="270" height="142" rx="18"/>
+    </g>
+    <g font-size="23" font-weight="700" text-anchor="middle">
+      <text x="179" y="200" fill="#edf4ff">Host system</text>
+      <text x="560" y="192" fill="#32c8b0">Compact interface</text>
+      <text x="941" y="200" fill="#edf4ff">Systolic core</text>
+    </g>
+    <g fill="#aebdd3" font-size="15" text-anchor="middle">
+      <text x="179" y="232">Application-side exchange</text>
+      <text x="560" y="229">Serial data link</text>
+      <text x="560" y="254">Integration boundary</text>
+      <text x="941" y="232">Existing compute design</text>
+    </g>
+    <path d="M329 216 H408 M339 208 L329 216 L339 224 M398 208 L408 216 L398 224 M712 216 H789 M722 208 L712 216 L722 224 M779 208 L789 216 L779 224" stroke="#f4bb61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="44" y="340" fill="#aebdd3" font-size="15">CONCEPTUAL VIEW  •  NOT AN IMPLEMENTATION SCHEMATIC</text>
+  </g>
+</svg>
