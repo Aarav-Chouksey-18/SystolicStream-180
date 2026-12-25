@@ -1,11 +1,11 @@
-# SystolicLink-180
+# SystolicStream-180
 ### A compact host interface for an existing 2 × 2 systolic accelerator
 
 ![Conceptual architecture](docs/assets/architecture.svg)
 
 *Fig. 1. The wrapper changes the host interface while preserving the original 2 × 2 arithmetic core.*
 
-**SystolicLink-180** is an academic digital VLSI project that wraps a previously verified systolic compute core with a compact host interface. The underlying arithmetic core is preserved; the project focuses on reducing external signal count, delivering a more manageable integration boundary, and validating the result through a 180 nm lab implementation.
+**SystolicStream-180** (original lab project: SystolicLink-180) is an academic digital VLSI project that wraps a previously verified systolic compute core with a compact host interface. The underlying arithmetic core is preserved; the project focuses on reducing external signal count, delivering a more manageable integration boundary, and validating the result through a 180 nm lab implementation.
 
 ![Signal interface comparison](docs/assets/interface-comparison.svg)
 
