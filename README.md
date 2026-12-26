@@ -40,3 +40,13 @@ Explore the [verification and interpretation notes](docs/verification.md) for th
 The routed core and corresponding logic were verified at the educational lab milestone. The reported timing is based on the configured lab RC model and analysis views, and the hold margin is very small. Approved foundry extraction, independent foundry-rule checks, layout-versus-schematic verification, metal-density/fill closure, full-chip integration and final tapeout signoff remain outside this completed milestone.
 
 This repository is a **project showcase**, not an implementation release. RTL, testbenches, process libraries, physical databases, raw GDSII, tool scripts and replication instructions are intentionally excluded. The preserved original compute project and this wrapper project remain separate.
+
+## Project pictures
+
+![Hold repair](docs/showcase/hold-repair.png)
+
+Worst hold slack across four reported milestones: −258, +2, −384 and +1 ps. Source: Dec 25 SCL180 lab post-CTS/post-route timing and repair summaries; final value in public docs/verification.md. No new run.
+
+![Matrix record](docs/showcase/matrix-record.png)
+
+Sixteen checked output bytes per matrix across 522 completed matrices. Source: Published docs/verification.md; diagram denotes record size only. No internal protocol or payload is disclosed.
